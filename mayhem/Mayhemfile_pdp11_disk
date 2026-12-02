@@ -1,0 +1,9 @@
+project: savantenvs/simh
+target: pdp11_disk
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/pdp11_disk/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/bin/pdp11_disk
+    libfuzzer: true
+    timeout: 10

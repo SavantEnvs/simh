@@ -1,0 +1,8 @@
+show version
+show devices
+examine state
+dir
+reset all
+echo hello
+evaluate tad 200
+show fpp

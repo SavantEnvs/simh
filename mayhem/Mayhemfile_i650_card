@@ -1,0 +1,9 @@
+project: savantenvs/simh
+target: i650_card
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/i650_card/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/bin/i650_card
+    libfuzzer: true
+    timeout: 10

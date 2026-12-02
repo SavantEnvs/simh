@@ -1,0 +1,9 @@
+project: savantenvs/simh
+target: pdp8_restore
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/pdp8_restore/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/bin/pdp8_restore
+    libfuzzer: true
+    timeout: 10

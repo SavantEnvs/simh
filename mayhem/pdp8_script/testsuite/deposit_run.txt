@@ -1,0 +1,9 @@
+deposit 200 7200
+deposit 201 1205
+deposit 202 7402
+deposit 205 0042
+run 200
+examine ac
+examine -m 200-205
+evaluate 1234+77
+show cpu

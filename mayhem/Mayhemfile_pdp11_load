@@ -1,0 +1,9 @@
+project: savantenvs/simh
+target: pdp11_load
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/pdp11_load/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/bin/pdp11_load
+    libfuzzer: true
+    timeout: 10

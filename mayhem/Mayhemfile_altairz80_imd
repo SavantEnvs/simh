@@ -1,0 +1,9 @@
+project: savantenvs/simh
+target: altairz80_imd
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/altairz80_imd/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/bin/altairz80_imd
+    libfuzzer: true
+    timeout: 10
